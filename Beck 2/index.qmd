@@ -1,0 +1,87 @@
+---
+title: "Beck Zimmerman"
+pagetitle: "Beck Zimmerman"
+---
+
+::: {.hero}
+![](images/headshot.jpg){.hero-photo fig-alt="Headshot of Beck Zimmerman"}
+
+::: {.hero-text}
+[UCLA · Statistics & Data Science · Class of 2027]{.eyebrow}
+
+# Beck Zimmerman
+
+[I find the story in the numbers and tell it on screen, with volleyball analytics for USA Beach Volleyball and UCLA, and sports and interview video for athletes, teams and the UCLA Alumni Association.]{.tagline}
+
+::: {.btn-row}
+[<i class="bi bi-envelope"></i> Email me](mailto:beck_zimmerman@icloud.com){.primary}
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/beck-zimmerman-45317a312/)
+[<i class="bi bi-github"></i> GitHub](https://github.com/Zimmy1234)
+[<i class="bi bi-instagram"></i> @beckzmedia](https://www.instagram.com/beckzmedia/)
+[<i class="bi bi-file-earmark-person"></i> Resume](resume.qmd)
+:::
+:::
+:::
+
+## What I do
+
+::: {.card-grid}
+::: {.tile}
+[<i class="bi bi-graph-up-arrow"></i>]{.icon}
+
+#### Sports analytics
+
+Attack difficulty ratings, weather-linked match data and scouting reports for
+USA Beach Volleyball and UCLA's D1 indoor program.
+:::
+
+::: {.tile}
+[<i class="bi bi-camera-reels"></i>]{.icon}
+
+#### Video & photo
+
+Alumni interviews for UCLA, sponsor content for college and pro athletes, and
+volleyball social media under [@beckzmedia](https://www.instagram.com/beckzmedia/).
+:::
+
+::: {.tile}
+[<i class="bi bi-people"></i>]{.icon}
+
+#### Leadership
+
+Founded the volleyball group in Bruin Sports Analytics and a middle school
+boys volleyball program, and run daily operations as UCLA's head team manager.
+:::
+:::
+
+## Education
+
+::: {.tile}
+#### University of California, Los Angeles
+
+[B.S. Statistics & Data Science · Expected June 2027 · GPA 3.38]{.meta}
+
+**Relevant coursework:** Machine Learning Models & Data Mining, Linear Models,
+Data Analysis & Regression, Probability, Mathematical Statistics, Applied
+Geostatistics, Time Series Analysis, Statistical Consulting, Bayesian
+Statistics, Monte Carlo Methods
+:::
+
+## Skills
+
+::: {.chip-list}
+[R]{} [Tableau]{} [Microsoft Excel]{} [Volleystation]{} [AI tools]{}
+[Adobe Creative Suite]{} [DaVinci Resolve]{} [Filmora]{} [DSLR camera work]{}
+[Social media content]{} [Communication]{} [Organization]{}
+:::
+
+::: {.contact-strip}
+### Let's work together
+
+Email [beck_zimmerman@icloud.com](mailto:beck_zimmerman@icloud.com) or call [(805) 798-3680](tel:+18057983680).
+
+::: {.btn-row}
+[<i class="bi bi-briefcase"></i> See my experience](experience.qmd)
+[<i class="bi bi-kanban"></i> Browse projects](projects.qmd)
+:::
+:::

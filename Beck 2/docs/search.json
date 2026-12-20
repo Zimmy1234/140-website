@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Beck Zimmerman",
+    "section": "",
+    "text": "UCLA · Statistics & Data Science · Class of 2027\n\n\nI find the story in the numbers and tell it on screen, with volleyball analytics for USA Beach Volleyball and UCLA, and sports and interview video for athletes, teams and the UCLA Alumni Association.\n\n Email me  LinkedIn  GitHub  @beckzmedia  Resume"
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Beck Zimmerman",
+    "section": "What I do",
+    "text": "What I do\n\n\n\n\nSports analytics\nAttack difficulty ratings, weather-linked match data and scouting reports for USA Beach Volleyball and UCLA’s D1 indoor program.\n\n\n\n\n\nVideo & photo\nAlumni interviews for UCLA, sponsor content for college and pro athletes, and volleyball social media under @beckzmedia.\n\n\n\n\n\nLeadership\nFounded the volleyball group in Bruin Sports Analytics and a middle school boys volleyball program, and run daily operations as UCLA’s head team manager."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Beck Zimmerman",
+    "section": "Education",
+    "text": "Education\n\nUniversity of California, Los Angeles\nB.S. Statistics & Data Science · Expected June 2027 · GPA 3.38\nRelevant coursework: Machine Learning Models & Data Mining, Linear Models, Data Analysis & Regression, Probability, Mathematical Statistics, Applied Geostatistics, Time Series Analysis, Statistical Consulting, Bayesian Statistics, Monte Carlo Methods"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Beck Zimmerman",
+    "section": "Skills",
+    "text": "Skills\n\nR Tableau Microsoft Excel Volleystation AI tools Adobe Creative Suite DaVinci Resolve Filmora DSLR camera work Social media content Communication Organization\n\n\nLet’s work together\nEmail beck_zimmerman@icloud.com or call (805) 798-3680.\n\n See my experience  Browse projects"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Projects\nAnalytics, modeling and a game I’m building on the side.\n\n\n\n\n\nVolleyball Analytics Dashboard\n\nDashboard UCLA Women’s Volleyball\n\nA dashboard the team uses during the season to spot patterns in serve reception, blocking strength, offensive efficiency and more.\n\n\n\n\n\nHitter Efficiency Across Matches\n\nR Time series ARIMA\n\nA report on hitter efficiency within one match (UCLA vs. Nebraska) and across UCLA’s season averages, with an ARIMA model that predicts efficiency in a possible fifth set.\n\n\n\n\n\nAttack Difficulty Rating\n\nR USA Beach Volleyball\n\nA difficulty score for each attack type, built from binned attack coordinates and historical outcomes. Predicting each player’s next attack is the next step.\n\n\n\n\n\nBayesian Analysis of NFL Field Goals\n\nR Bayesian modeling Fall 2026\n\nA Bayesian analysis of field goal success using public nflverse play-by-play data.\n\n\n\n\n\nBeach Volleyball Video Game\n\nJavaScript HTML5 Canvas Game design\n\nA controller-ready 2v2 beach volleyball game played in the browser. Passing, setting and hitting use release timing plus stick aiming, and the AI plays real tendencies. It features real AVP players, Manhattan Beach and other venues, local multiplayer and a My Career mode.\n\n\n\n\n\nCo-op Roguelite Game\n\nGodot GDScript Game design\n\nA co-op action roguelite where players fight waves of enemies across themed factions, with level-up upgrades, quest-based progression and a pixel-art style."
+  },
+  {
+    "objectID": "experience.html",
+    "href": "experience.html",
+    "title": "Experience",
+    "section": "",
+    "text": "Data, video and leadership work, newest first."
+  },
+  {
+    "objectID": "experience.html#data-analytics",
+    "href": "experience.html#data-analytics",
+    "title": "Experience",
+    "section": "Data & Analytics",
+    "text": "Data & Analytics\n\n\nSeasonal Contract Analyst · USA Beach Volleyball\nJune 2026 – Present\n\nAdding a weather data API to the match database so every match carries its weather conditions\nBinning attack coordinates by court placement\nBuilding a difficulty rating for attack types from historical attack outcome data\n\n\n\nData Analyst Intern · UCLA Indoor Volleyball (D1)\nAugust 2024 – Present\n\nWork with the lead statistician to keep match data accurate in Volleystation\nHelp prepare scouting reports for upcoming opponents for the team, coaches and players"
+  },
+  {
+    "objectID": "experience.html#video-media",
+    "href": "experience.html#video-media",
+    "title": "Experience",
+    "section": "Video & Media",
+    "text": "Video & Media\n\n\nVideo Production Intern · UCLA Alumni Association\nMarch 2026 – Present\n\nFilm and edit video interviews with UCLA alumni as part of the Media Department’s team of editors\nResearch subjects and build paper edits and rough cuts\nEdit short-form content for multiple social media platforms\n\n\n\nFreelance Sports Videographer & Photographer · @beckzmedia\nMay 2024 – Present\n\nProduce video and photos for college teams, college athletes and pro athletes\nCreate sponsor and marketing content for athletes and deliver it on deadline\n\n\n\nHead Videographer · Colorado Cupcakes\nMay 2024 – Present\n\nFilm, edit and design volleyball content for the team’s social media"
+  },
+  {
+    "objectID": "experience.html#leadership-volleyball",
+    "href": "experience.html#leadership-volleyball",
+    "title": "Experience",
+    "section": "Leadership & Volleyball",
+    "text": "Leadership & Volleyball\n\n\nHead Team Manager · UCLA Women’s Indoor Volleyball (D1)\nJanuary 2024 – Present\n\nCoordinate daily operations between the director of operations, coaches and players so practices and matches run smoothly\n\n\n\nFounder & Head of Volleyball Group · Bruin Sports Analytics\n\nFounded this committee to connect Bruin Sports Analytics with UCLA’s D1 indoor volleyball teams\nRan member interviews and selection; now manage members as they build data reports for the teams and club presentations\n\n\n\nPlayer & Social Media Chair · UCLA Club Beach Volleyball\n\nCompete in tournaments against other universities\nCreate graphics and video content for the team’s social media\n\n\n\nMember · Bruins Broadcasting Club\n\nHelp broadcast live events for student organizations with camera work, technical directing and equipment setup\n\n\n\nFounder & Head Coach, Boys Volleyball · Matilija Middle School\nJanuary 2021 – June 2023\n\nFounded and coached the school’s first boys volleyball program during my junior and senior years of high school, building a pipeline of players into the local high school program"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Resume\nTwo versions: one for data analytics roles, one for media roles.\n\n\nData AnalyticsMedia\n\n\n Download PDF\n\n  Download the data analytics resume.\n\n\n\n Download PDF\n\n  Download the media resume."
+  }
+]

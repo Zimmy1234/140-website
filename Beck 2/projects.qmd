@@ -1,0 +1,91 @@
+---
+title: "Projects"
+---
+
+::: {.page-head}
+# Projects
+
+Analytics, modeling and a game I'm building on the side.
+:::
+
+::: {.card-grid}
+::: {.tile}
+[<i class="bi bi-speedometer2"></i>]{.icon}
+
+#### Volleyball Analytics Dashboard
+
+::: {.tags}
+[Dashboard]{} [UCLA Women's Volleyball]{}
+:::
+
+A dashboard the team uses during the season to spot patterns in serve
+reception, blocking strength, offensive efficiency and more.
+:::
+
+::: {.tile}
+[<i class="bi bi-activity"></i>]{.icon}
+
+#### Hitter Efficiency Across Matches
+
+::: {.tags}
+[R]{} [Time series]{} [ARIMA]{}
+:::
+
+A report on hitter efficiency within one match (UCLA vs. Nebraska) and across
+UCLA's season averages, with an ARIMA model that predicts efficiency in a
+possible fifth set.
+:::
+
+::: {.tile}
+[<i class="bi bi-bullseye"></i>]{.icon}
+
+#### Attack Difficulty Rating
+
+::: {.tags}
+[R]{} [USA Beach Volleyball]{}
+:::
+
+A difficulty score for each attack type, built from binned attack coordinates
+and historical outcomes. Predicting each player's next attack is the next step.
+:::
+
+::: {.tile}
+[<i class="bi bi-diagram-3"></i>]{.icon}
+
+#### Bayesian Analysis of NFL Field Goals
+
+::: {.tags}
+[R]{} [Bayesian modeling]{} [Fall 2026]{}
+:::
+
+A Bayesian analysis of field goal success using public nflverse play-by-play data.
+:::
+
+::: {.tile}
+[<i class="bi bi-dribbble"></i>]{.icon}
+
+#### Beach Volleyball Video Game
+
+::: {.tags}
+[JavaScript]{} [HTML5 Canvas]{} [Game design]{}
+:::
+
+A controller-ready 2v2 beach volleyball game played in the browser. Passing,
+setting and hitting use release timing plus stick aiming, and the AI plays
+real tendencies. It features real AVP players, Manhattan Beach and other
+venues, local multiplayer and a My Career mode.
+:::
+
+::: {.tile}
+[<i class="bi bi-controller"></i>]{.icon}
+
+#### Co-op Roguelite Game
+
+::: {.tags}
+[Godot]{} [GDScript]{} [Game design]{}
+:::
+
+A co-op action roguelite where players fight waves of enemies across themed
+factions, with level-up upgrades, quest-based progression and a pixel-art style.
+:::
+:::

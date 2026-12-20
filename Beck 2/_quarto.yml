@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Beck Zimmerman"
+  page-navigation: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: experience.qmd
+        text: Experience
+      - href: projects.qmd
+        text: Projects
+      - href: resume.qmd
+        text: Resume
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/beck-zimmerman-45317a312/
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:beck_zimmerman@icloud.com
+        aria-label: Email
+      - icon: github
+        href: https://github.com/Zimmy1234
+        aria-label: GitHub
+      - icon: instagram
+        href: https://www.instagram.com/beckzmedia/
+        aria-label: Instagram (@beckzmedia)
+  page-footer:
+    center: "© 2026 Beck Zimmerman · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    page-layout: article
+    smooth-scroll: true
+    include-after-body: animations.html

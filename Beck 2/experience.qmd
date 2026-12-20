@@ -1,0 +1,96 @@
+---
+title: "Experience"
+---
+
+::: {.page-head}
+# Experience
+
+Data, video and leadership work, newest first.
+:::
+
+## Data & Analytics
+
+::: {.timeline}
+::: {.tile}
+#### Seasonal Contract Analyst · USA Beach Volleyball
+[June 2026 – Present]{.meta}
+
+- Adding a weather data API to the match database so every match carries its weather conditions
+- Binning attack coordinates by court placement
+- Building a difficulty rating for attack types from historical attack outcome data
+:::
+
+::: {.tile}
+#### Data Analyst Intern · UCLA Indoor Volleyball (D1)
+[August 2024 – Present]{.meta}
+
+- Work with the lead statistician to keep match data accurate in Volleystation
+- Help prepare scouting reports for upcoming opponents for the team, coaches and players
+:::
+:::
+
+## Video & Media
+
+::: {.timeline}
+::: {.tile}
+#### Video Production Intern · UCLA Alumni Association
+[March 2026 – Present]{.meta}
+
+- Film and edit video interviews with UCLA alumni as part of the Media Department's team of editors
+- Research subjects and build paper edits and rough cuts
+- Edit short-form content for multiple social media platforms
+:::
+
+::: {.tile}
+#### Freelance Sports Videographer & Photographer · [@beckzmedia](https://www.instagram.com/beckzmedia/)
+[May 2024 – Present]{.meta}
+
+- Produce video and photos for college teams, college athletes and pro athletes
+- Create sponsor and marketing content for athletes and deliver it on deadline
+:::
+
+::: {.tile}
+#### Head Videographer · Colorado Cupcakes
+[May 2024 – Present]{.meta}
+
+- Film, edit and design volleyball content for the team's social media
+:::
+:::
+
+## Leadership & Volleyball
+
+::: {.timeline}
+::: {.tile}
+#### Head Team Manager · UCLA Women's Indoor Volleyball (D1)
+[January 2024 – Present]{.meta}
+
+- Coordinate daily operations between the director of operations, coaches and players so practices and matches run smoothly
+:::
+
+::: {.tile}
+#### Founder & Head of Volleyball Group · Bruin Sports Analytics
+
+- Founded this committee to connect Bruin Sports Analytics with UCLA's D1 indoor volleyball teams
+- Ran member interviews and selection; now manage members as they build data reports for the teams and club presentations
+:::
+
+::: {.tile}
+#### Player & Social Media Chair · UCLA Club Beach Volleyball
+
+- Compete in tournaments against other universities
+- Create graphics and video content for the team's social media
+:::
+
+::: {.tile}
+#### Member · Bruins Broadcasting Club
+
+- Help broadcast live events for student organizations with camera work, technical directing and equipment setup
+:::
+
+::: {.tile}
+#### Founder & Head Coach, Boys Volleyball · Matilija Middle School
+[January 2021 – June 2023]{.meta}
+
+- Founded and coached the school's first boys volleyball program during my junior and senior years of high school, building a pipeline of players into the local high school program
+:::
+:::

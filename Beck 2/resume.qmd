@@ -1,0 +1,33 @@
+---
+title: "Resume"
+---
+
+::: {.page-head}
+# Resume
+
+Two versions: one for data analytics roles, one for media roles.
+:::
+
+::: {.panel-tabset}
+
+## Data Analytics
+
+[<i class="bi bi-download"></i> Download PDF](files/Beck_Zimmerman_Resume_Data_Analytics.pdf){.btn .btn-primary}
+
+```{=html}
+<object class="resume-frame" data="files/Beck_Zimmerman_Resume_Data_Analytics.pdf" type="application/pdf">
+  <p><a href="files/Beck_Zimmerman_Resume_Data_Analytics.pdf">Download the data analytics resume.</a></p>
+</object>
+```
+
+## Media
+
+[<i class="bi bi-download"></i> Download PDF](files/Beck_Zimmerman_Resume_Media.pdf){.btn .btn-primary}
+
+```{=html}
+<object class="resume-frame" data="files/Beck_Zimmerman_Resume_Media.pdf" type="application/pdf">
+  <p><a href="files/Beck_Zimmerman_Resume_Media.pdf">Download the media resume.</a></p>
+</object>
+```
+
+:::
